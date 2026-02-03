@@ -35,9 +35,6 @@ Angular · Banco de Dados NoSQL · XML, AJAX e JSON · Linguagem C Avançado · 
 
 📌 *Em constante aprendizado, aplicando os conhecimentos no desenvolvimento de projetos reais, práticos e dinâmicos.*
 
-## 📊 Status do GitHub
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Marcs13013&show_icons=true&theme=tokyonight)
-
 ## 🌐 Onde me encontrar
 💼 LinkedIn: https://www.linkedin.com/in/marcus-vinicius-bueno-elias/  
 💻 GitHub: https://github.com/Marcs13013
