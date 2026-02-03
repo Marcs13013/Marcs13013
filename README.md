@@ -5,14 +5,14 @@
 
 **Linguagens & Web:**  
 <img src="https://cdn.simpleicons.org/html5/E34F26" width="20"/> HTML &nbsp;
-<img src="https://cdn.simpleicons.org/css3/1572B6" width="20"/> CSS &nbsp;
+<img src="https://cdn.simpleicons.org/css/1572B6" width="20"/> CSS &nbsp;
 <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="20"/> JavaScript &nbsp;
 <img src="https://cdn.simpleicons.org/typescript/3178C6" width="20"/> TypeScript &nbsp;
 <img src="https://cdn.simpleicons.org/php/777BB4" width="20"/> PHP
 
 **Frameworks & Bibliotecas:**  
 <img src="https://cdn.simpleicons.org/react/61DAFB" width="20"/> React &nbsp;
-<img src="https://cdn.simpleicons.org/reactnative/61DAFB" width="20"/> React Native &nbsp;
+<img src="https://cdn.simpleicons.org/react/61DAFB" width="20"/> React Native &nbsp;
 <img src="https://cdn.simpleicons.org/angular/DD0031" width="20"/> Angular &nbsp;
 <img src="https://cdn.simpleicons.org/laravel/FF2D20" width="20"/> Laravel
 
